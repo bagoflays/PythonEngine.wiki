@@ -1,5 +1,5 @@
 # Creating character
-## Folders
+## Folder Setup
 So to add a character in FNF, it has to be in a folder. So we are gonna make one.
 
 First create a folder in `assets/Images/Characters`. You can name it anything.
